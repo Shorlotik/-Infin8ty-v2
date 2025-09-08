@@ -5,10 +5,8 @@ services:
     build: .
     container_name: infin8ty-v2-website
     ports:
-      - "80:80"
-      - "443:443"
+      - "8080:80"  # Changed to avoid port conflicts
     volumes:
-      - ./ssl:/etc/nginx/ssl:ro
       - ./logs:/var/log/nginx
     environment:
       - DOMAIN=infin8ty-v2.dev.progmateq.com
@@ -16,44 +14,16 @@ services:
     restart: unless-stopped
     networks:
       - infin8ty-network
-    labels:
-      - "traefik.enable=true"
-      - "traefik.http.routers.infin8ty-v2.rule=Host(`infin8ty-v2.dev.progmateq.com`)"
-      - "traefik.http.routers.infin8ty-v2.entrypoints=websecure"
-      - "traefik.http.routers.infin8ty-v2.tls.certresolver=letsencrypt"
-      - "traefik.http.services.infin8ty-v2.loadbalancer.server.port=80"
-
-  # Traefik for automatic SSL (optional)
-  traefik:
-    image: traefik:v2.10
-    container_name: infin8ty-traefik
-    command:
-      - "--api.insecure=true"
-      - "--providers.docker=true"
-      - "--providers.docker.exposedbydefault=false"
-      - "--entrypoints.web.address=:80"
-      - "--entrypoints.websecure.address=:443"
-      - "--certificatesresolvers.letsencrypt.acme.email=admin@progmateq.com"
-      - "--certificatesresolvers.letsencrypt.acme.storage=/letsencrypt/acme.json"
-      - "--certificatesresolvers.letsencrypt.acme.httpchallenge.entrypoint=web"
-    ports:
-      - "80:80"
-      - "443:443"
-      - "8080:8080" # Traefik dashboard
-    volumes:
-      - /var/run/docker.sock:/var/run/docker.sock:ro
-      - ./letsencrypt:/letsencrypt
-    restart: unless-stopped
-    networks:
-      - infin8ty-network
-    profiles:
-      - ssl
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
 
 networks:
   infin8ty-network:
     driver: bridge
 
 volumes:
-  ssl:
   logs:
-  letsencrypt:
