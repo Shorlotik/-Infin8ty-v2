@@ -3,20 +3,8 @@ services:
     image: ${CI_REGISTRY_IMAGE}:${DOCKER_IMAGE_TAG}
     container_name: infin8ty-v2-website
     ports:
-      - "10002:80"  # Port 10002 to avoid conflicts with other services
+      - "10002:80"
     environment:
       - DOMAIN=infin8ty-v2.dev.progmateq.com
       - SITE_URL=https://infin8ty-v2.dev.progmateq.com
     restart: unless-stopped
-    networks:
-      - infin8ty-network
-    healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost/health"]
-      interval: 30s
-      timeout: 10s
-      retries: 3
-      start_period: 40s
-
-networks:
-  infin8ty-network:
-    driver: bridge

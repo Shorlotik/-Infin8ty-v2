@@ -34,23 +34,6 @@ Get version:
     - if: '$CI_COMMIT_BRANCH == "main" && $CI_PIPELINE_SOURCE == "web"'
       when: always
     - when: never
-
-Deploy prod:
-  stage: deploy-prod
-  environment:
-    name: production
-  <<: *deploy-template
-  script:
-    - docker context create remote --description "remote docker host" --docker "host=ssh://$SSH_USER@$SSH_HOST"
-    - docker context use remote
-    - docker context ls
-    - docker compose --context remote -f deploy-docker-compose.yml pull -q
-    - docker compose --context remote -f deploy-docker-compose.yml up -d
-    - docker --context remote ps
-  rules:
-    - if: '$CI_COMMIT_TAG'
-      when: manual
-    - when: never
   artifacts:
     reports:
       dotenv: build.env
@@ -87,23 +70,6 @@ Build and push docker image:
       when: always
     - when: never
 
-Deploy prod:
-  stage: deploy-prod
-  environment:
-    name: production
-  <<: *deploy-template
-  script:
-    - docker context create remote --description "remote docker host" --docker "host=ssh://$SSH_USER@$SSH_HOST"
-    - docker context use remote
-    - docker context ls
-    - docker compose --context remote -f deploy-docker-compose.yml pull -q
-    - docker compose --context remote -f deploy-docker-compose.yml up -d
-    - docker --context remote ps
-  rules:
-    - if: '$CI_COMMIT_TAG'
-      when: manual
-    - when: never
-
 Deploy dev:
   stage: deploy-dev
   environment:
@@ -113,8 +79,8 @@ Deploy dev:
     - docker context create remote --description "remote docker host" --docker "host=ssh://$SSH_USER@$SSH_HOST"
     - docker context use remote
     - docker context ls
-    - docker compose --context remote -f deploy-docker-compose.yml pull -q
-    - docker compose --context remote -f deploy-docker-compose.yml up -d
+    - docker-compose --context remote -f deploy-docker-compose.yml pull -q
+    - docker-compose --context remote -f deploy-docker-compose.yml up -d
     - docker --context remote ps
   rules:
     - if: '$CI_COMMIT_BRANCH == "main" && $CI_PIPELINE_SOURCE == "push"'
@@ -123,21 +89,4 @@ Deploy dev:
       when: always
     - if: '$CI_COMMIT_BRANCH == "main" && $CI_PIPELINE_SOURCE == "web"'
       when: always
-    - when: never
-
-Deploy prod:
-  stage: deploy-prod
-  environment:
-    name: production
-  <<: *deploy-template
-  script:
-    - docker context create remote --description "remote docker host" --docker "host=ssh://$SSH_USER@$SSH_HOST"
-    - docker context use remote
-    - docker context ls
-    - docker compose --context remote -f deploy-docker-compose.yml pull -q
-    - docker compose --context remote -f deploy-docker-compose.yml up -d
-    - docker --context remote ps
-  rules:
-    - if: '$CI_COMMIT_TAG'
-      when: manual
     - when: never
