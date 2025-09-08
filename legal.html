@@ -9,7 +9,7 @@
     
     <!-- SEO Meta Tags -->
     <meta name="description" content="Legal documents for Infin8ty payment services. Terms of Service, Privacy Policy, Cookie Policy, and Acceptable Use Policy.">
-    <meta name="keywords" content="Infin8ty legal, terms of service, privacy policy, cookie policy">
+    <meta name="keywords" content="Infin8ty legal, terms of service, privacy policy, cookie policy, legal documents">
     <meta name="author" content="Infin8ty Team">
     <meta name="robots" content="index, follow">
     
@@ -26,16 +26,25 @@
         <nav class="nav">
             <div class="nav-container">
                 <div class="logo">
-                    <img src="logo.png" alt="Infin8ty Logo" class="logo-img">
-                    <span class="logo-text">Infin8ty</span>
+                    <a href="index.html" class="logo-link">
+                        <img src="logo.png" alt="Infin8ty Logo" class="logo-img">
+                        <span class="logo-text">Infin8ty</span>
+                    </a>
                 </div>
                 <ul class="nav-menu">
                     <li><a href="index.html" class="nav-link">Home</a></li>
-                    <li><a href="index.html#features" class="nav-link">Features</a></li>
-                    <li><a href="index.html#pricing" class="nav-link">Pricing</a></li>
-                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="debit-card.html" class="nav-link">Debit Card</a></li>
+                    <li><a href="offshore-banking.html" class="nav-link">Offshore Banking</a></li>
+                    <li><a href="transact.html" class="nav-link">Transact</a></li>
+                    <li><a href="wallet.html" class="nav-link">Wallet</a></li>
+                    <li><a href="contact-us.html" class="nav-link">Contact</a></li>
                     <li><a href="legal.html" class="nav-link active">Legal</a></li>
                 </ul>
+                <div class="nav-actions">
+                    <a href="log-in.html" class="btn btn-secondary">Log In</a>
+                    <a href="sign-up.html" class="btn btn-primary">Sign Up</a>
+                </div>
                 <div class="nav-toggle">
                     <span></span>
                     <span></span>
@@ -45,177 +54,219 @@
         </nav>
     </header>
 
-    <!-- Legal Content -->
+    <!-- Main Content -->
     <main class="legal-main">
-        <div class="container">
-            <div class="legal-header">
-                <h1>Legal Documents</h1>
-                <p>Important information about using Infin8ty's services</p>
+        <!-- Hero Section -->
+        <section class="legal-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Legal Documents</h1>
+                    <p class="hero-subtitle">Important legal information about Infin8ty services and your rights as a user.</p>
+                </div>
             </div>
+        </section>
 
-            <div class="legal-content">
-                <!-- Terms of Service -->
-                <section class="legal-section" id="terms">
+        <!-- Legal Documents Navigation -->
+        <section class="legal-nav">
+            <div class="container">
+                <div class="legal-nav-grid">
+                    <a href="#terms" class="legal-nav-item">
+                        <div class="nav-icon">
+                            <img src="logo.png" alt="Infin8ty" class="nav-img">
+                        </div>
+                        <h3>Terms of Service</h3>
+                        <p>General terms and conditions for using Infin8ty services</p>
+                    </a>
+                    <a href="#privacy" class="legal-nav-item">
+                        <div class="nav-icon">
+                            <img src="logo.png" alt="Infin8ty" class="nav-img">
+                        </div>
+                        <h3>Privacy Policy</h3>
+                        <p>How we collect, use, and protect your personal information</p>
+                    </a>
+                    <a href="#cookies" class="legal-nav-item">
+                        <div class="nav-icon">
+                            <img src="logo.png" alt="Infin8ty" class="nav-img">
+                        </div>
+                        <h3>Cookie Policy</h3>
+                        <p>Information about cookies and tracking technologies</p>
+                    </a>
+                    <a href="#acceptable-use" class="legal-nav-item">
+                        <div class="nav-icon">
+                            <img src="logo.png" alt="Infin8ty" class="nav-img">
+                        </div>
+                        <h3>Acceptable Use Policy</h3>
+                        <p>Guidelines for proper use of Infin8ty services</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Terms of Service -->
+        <section class="legal-content" id="terms">
+            <div class="container">
+                <div class="legal-document">
                     <h2>Terms of Service</h2>
-                    <p><strong>Last updated:</strong> January 1, 2024</p>
-                    
-                    <h3>1. Acceptance of Terms</h3>
-                    <p>By accessing and using Infin8ty's payment processing services, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services.</p>
-                    
-                    <h3>2. Description of Services</h3>
-                    <p>Infin8ty provides payment processing services, including but not limited to payment gateway integration, fraud protection, and transaction management for businesses and individuals.</p>
-                    
-                    <h3>3. User Responsibilities</h3>
-                    <p>You are responsible for:</p>
-                    <ul>
-                        <li>Providing accurate and complete information</li>
-                        <li>Maintaining the security of your account</li>
-                        <li>Complying with all applicable laws and regulations</li>
-                        <li>Ensuring your use of our services is lawful</li>
-                    </ul>
-                    
-                    <h3>4. Payment Terms</h3>
-                    <p>Fees are charged according to our published pricing schedule. All fees are non-refundable except as required by law or as specified in these terms.</p>
-                    
-                    <h3>5. Termination</h3>
-                    <p>Either party may terminate this agreement with 30 days written notice. Upon termination, you will remain liable for any outstanding fees or charges.</p>
-                </section>
+                    <div class="document-content">
+                        <h3>1. Acceptance of Terms</h3>
+                        <p>By accessing and using Infin8ty services, you accept and agree to be bound by the terms and provision of this agreement.</p>
+                        
+                        <h3>2. Description of Service</h3>
+                        <p>Infin8ty provides offshore banking, debit card, and digital wallet services. We reserve the right to modify or discontinue the service at any time.</p>
+                        
+                        <h3>3. User Responsibilities</h3>
+                        <p>Users are responsible for maintaining the confidentiality of their account information and for all activities that occur under their account.</p>
+                        
+                        <h3>4. Prohibited Uses</h3>
+                        <p>You may not use our service for any unlawful purpose or to solicit others to perform unlawful acts.</p>
+                        
+                        <h3>5. Limitation of Liability</h3>
+                        <p>Infin8ty shall not be liable for any indirect, incidental, special, consequential, or punitive damages.</p>
+                        
+                        <h3>6. Governing Law</h3>
+                        <p>These terms shall be governed by and construed in accordance with applicable international banking laws.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                <!-- Privacy Policy -->
-                <section class="legal-section" id="privacy">
+        <!-- Privacy Policy -->
+        <section class="legal-content" id="privacy">
+            <div class="container">
+                <div class="legal-document">
                     <h2>Privacy Policy</h2>
-                    <p><strong>Last updated:</strong> January 1, 2024</p>
-                    
-                    <h3>1. Information We Collect</h3>
-                    <p>We collect information you provide directly to us, such as when you create an account, use our services, or contact us for support.</p>
-                    
-                    <h3>2. How We Use Your Information</h3>
-                    <p>We use the information we collect to:</p>
-                    <ul>
-                        <li>Provide and maintain our services</li>
-                        <li>Process transactions and payments</li>
-                        <li>Detect and prevent fraud</li>
-                        <li>Communicate with you about our services</li>
-                        <li>Comply with legal obligations</li>
-                    </ul>
-                    
-                    <h3>3. Information Sharing</h3>
-                    <p>We do not sell, trade, or otherwise transfer your personal information to third parties except as described in this policy or with your consent.</p>
-                    
-                    <h3>4. Data Security</h3>
-                    <p>We implement appropriate security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.</p>
-                    
-                    <h3>5. Your Rights</h3>
-                    <p>You have the right to access, correct, or delete your personal information. You may also opt out of certain communications from us.</p>
-                </section>
+                    <div class="document-content">
+                        <h3>1. Information We Collect</h3>
+                        <p>We collect information you provide directly to us, such as when you create an account, make a transaction, or contact us for support.</p>
+                        
+                        <h3>2. How We Use Your Information</h3>
+                        <p>We use the information we collect to provide, maintain, and improve our services, process transactions, and communicate with you.</p>
+                        
+                        <h3>3. Information Sharing</h3>
+                        <p>We do not sell, trade, or otherwise transfer your personal information to third parties without your consent, except as described in this policy.</p>
+                        
+                        <h3>4. Data Security</h3>
+                        <p>We implement appropriate security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.</p>
+                        
+                        <h3>5. Your Rights</h3>
+                        <p>You have the right to access, update, or delete your personal information. You may also opt out of certain communications from us.</p>
+                        
+                        <h3>6. Changes to This Policy</h3>
+                        <p>We may update this privacy policy from time to time. We will notify you of any changes by posting the new policy on this page.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                <!-- Cookie Policy -->
-                <section class="legal-section" id="cookies">
+        <!-- Cookie Policy -->
+        <section class="legal-content" id="cookies">
+            <div class="container">
+                <div class="legal-document">
                     <h2>Cookie Policy</h2>
-                    <p><strong>Last updated:</strong> January 1, 2024</p>
-                    
-                    <h3>1. What Are Cookies</h3>
-                    <p>Cookies are small text files that are stored on your device when you visit our website. They help us provide you with a better experience and understand how you use our services.</p>
-                    
-                    <h3>2. Types of Cookies We Use</h3>
-                    <p>We use several types of cookies:</p>
-                    <ul>
-                        <li><strong>Essential cookies:</strong> Required for basic website functionality</li>
-                        <li><strong>Performance cookies:</strong> Help us understand how visitors interact with our website</li>
-                        <li><strong>Functional cookies:</strong> Remember your preferences and settings</li>
-                        <li><strong>Marketing cookies:</strong> Used to deliver relevant advertisements</li>
-                    </ul>
-                    
-                    <h3>3. Managing Cookies</h3>
-                    <p>You can control and manage cookies through your browser settings. However, disabling certain cookies may affect the functionality of our website.</p>
-                    
-                    <h3>4. Third-Party Cookies</h3>
-                    <p>Some cookies on our website are set by third-party services that we use, such as analytics providers and payment processors.</p>
-                </section>
+                    <div class="document-content">
+                        <h3>1. What Are Cookies</h3>
+                        <p>Cookies are small text files that are placed on your computer or mobile device when you visit our website.</p>
+                        
+                        <h3>2. How We Use Cookies</h3>
+                        <p>We use cookies to enhance your experience, analyze site usage, and assist in our marketing efforts.</p>
+                        
+                        <h3>3. Types of Cookies</h3>
+                        <p>We use essential cookies, performance cookies, and marketing cookies to provide and improve our services.</p>
+                        
+                        <h3>4. Managing Cookies</h3>
+                        <p>You can control and manage cookies through your browser settings. However, disabling cookies may affect the functionality of our website.</p>
+                        
+                        <h3>5. Third-Party Cookies</h3>
+                        <p>We may use third-party services that set their own cookies. These are governed by the respective third-party privacy policies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                <!-- Acceptable Use Policy -->
-                <section class="legal-section" id="acceptable-use">
+        <!-- Acceptable Use Policy -->
+        <section class="legal-content" id="acceptable-use">
+            <div class="container">
+                <div class="legal-document">
                     <h2>Acceptable Use Policy</h2>
-                    <p><strong>Last updated:</strong> January 1, 2024</p>
-                    
-                    <h3>1. Prohibited Activities</h3>
-                    <p>You may not use our services to:</p>
-                    <ul>
-                        <li>Process payments for illegal goods or services</li>
-                        <li>Engage in fraudulent or deceptive practices</li>
-                        <li>Violate any applicable laws or regulations</li>
-                        <li>Infringe on intellectual property rights</li>
-                        <li>Transmit malware or harmful code</li>
-                    </ul>
-                    
-                    <h3>2. Compliance Requirements</h3>
-                    <p>You must comply with all applicable laws, including but not limited to:</p>
-                    <ul>
-                        <li>Anti-money laundering regulations</li>
-                        <li>Data protection and privacy laws</li>
-                        <li>Payment card industry standards</li>
-                        <li>Export control regulations</li>
-                    </ul>
-                    
-                    <h3>3. Consequences of Violations</h3>
-                    <p>Violations of this policy may result in account suspension, termination, or legal action as appropriate.</p>
-                </section>
+                    <div class="document-content">
+                        <h3>1. Permitted Uses</h3>
+                        <p>You may use Infin8ty services for lawful business and personal purposes in accordance with applicable laws and regulations.</p>
+                        
+                        <h3>2. Prohibited Activities</h3>
+                        <p>You may not use our services for money laundering, terrorist financing, fraud, or any other illegal activities.</p>
+                        
+                        <h3>3. Compliance Requirements</h3>
+                        <p>Users must comply with all applicable laws, regulations, and international sanctions programs.</p>
+                        
+                        <h3>4. Account Suspension</h3>
+                        <p>We reserve the right to suspend or terminate accounts that violate this acceptable use policy.</p>
+                        
+                        <h3>5. Reporting Violations</h3>
+                        <p>If you become aware of any violation of this policy, please report it to our compliance team immediately.</p>
+                    </div>
+                </div>
             </div>
+        </section>
 
-            <div class="legal-navigation">
-                <h3>Quick Navigation</h3>
-                <ul>
-                    <li><a href="#terms">Terms of Service</a></li>
-                    <li><a href="#privacy">Privacy Policy</a></li>
-                    <li><a href="#cookies">Cookie Policy</a></li>
-                    <li><a href="#acceptable-use">Acceptable Use Policy</a></li>
-                </ul>
+        <!-- Contact Information -->
+        <section class="legal-contact">
+            <div class="container">
+                <div class="contact-info">
+                    <h2>Legal Contact Information</h2>
+                    <p>If you have any questions about these legal documents, please contact us:</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <strong>Email:</strong> legal@infin8ty.io
+                        </div>
+                        <div class="contact-item">
+                            <strong>Phone:</strong> +1-800-INFIN8TY
+                        </div>
+                        <div class="contact-item">
+                            <strong>Address:</strong> Infin8ty Legal Department, Global Office
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div>
+        </section>
     </main>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <div class="footer-section">
-                    <div class="footer-logo">
-                        <img src="logo.png" alt="Infin8ty Logo" class="footer-logo-img">
-                        <span>Infin8ty</span>
+                <div class="footer-logo">
+                    <img src="logo.png" alt="Infin8ty Logo" class="footer-logo-img">
+                    <p>Copyright © 2024 | Infin8ty.io | All Rights Reserved</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="wallet.html">Infin8ty Platinum Wallet</a></li>
+                            <li><a href="debit-card.html">Infin8ty Platinum Visa Debit Card</a></li>
+                            <li><a href="offshore-banking.html">Offshore Bank Account</a></li>
+                        </ul>
                     </div>
-                    <p>Revolutionizing payment solutions for the digital age.</p>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="index.html">About Us</a></li>
+                            <li><a href="contact-us.html">Referral Program</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="legal.html">Terms & Conditions</a></li>
+                            <li><a href="legal.html">Privacy Policy</a></li>
+                            <li><a href="legal.html">Cookie Policy</a></li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="footer-section">
-                    <h4>Product</h4>
-                    <ul>
-                        <li><a href="index.html#features">Features</a></li>
-                        <li><a href="index.html#pricing">Pricing</a></li>
-                        <li><a href="index.html#contact">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Company</h4>
-                    <ul>
-                        <li><a href="#terms">Terms of Service</a></li>
-                        <li><a href="#privacy">Privacy Policy</a></li>
-                        <li><a href="#cookies">Cookie Policy</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Support</h4>
-                    <ul>
-                        <li><a href="index.html#contact">Contact Us</a></li>
-                        <li><a href="legal.html">Legal</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 Infin8ty. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
-    <script src="config.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

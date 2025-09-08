@@ -10,6 +10,23 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
     
+    // Raven mobile navigation toggle
+    const ravenNavToggle = document.querySelector('.raven-nav-menu-toggle');
+    const ravenNavMobile = document.querySelector('.raven-nav-menu-mobile');
+    const ravenNavClose = document.querySelector('.raven-nav-menu-close-button');
+    
+    if (ravenNavToggle && ravenNavMobile) {
+        ravenNavToggle.addEventListener('click', function() {
+            ravenNavMobile.classList.add('active');
+        });
+    }
+    
+    if (ravenNavClose && ravenNavMobile) {
+        ravenNavClose.addEventListener('click', function() {
+            ravenNavMobile.classList.remove('active');
+        });
+    }
+    
     // Close mobile menu when clicking on a link
     const navLinks = document.querySelectorAll('.nav-link');
     navLinks.forEach(link => {

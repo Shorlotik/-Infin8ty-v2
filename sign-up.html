@@ -8,192 +8,217 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Create your Infin8ty account. Join thousands of users enjoying secure payment solutions and banking services.">
-    <meta name="keywords" content="sign up, register, Infin8ty account, create account">
+    <meta name="description" content="Sign up for Infin8ty. Create your account and start using our offshore banking, debit card, and digital wallet services.">
+    <meta name="keywords" content="Infin8ty signup, create account, register, offshore banking, debit card">
     <meta name="author" content="Infin8ty Team">
     <meta name="robots" content="noindex, nofollow">
     
     <!-- Open Graph -->
     <meta property="og:title" content="Sign Up - Infin8ty">
-    <meta property="og:description" content="Create your Infin8ty account and start your financial journey.">
+    <meta property="og:description" content="Create your Infin8ty account today.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://infin8ty-v2.dev.progmateq.com/sign-up.html">
     <meta property="og:image" content="https://infin8ty-v2.dev.progmateq.com/logo.png">
 </head>
-<body class="auth-page">
+<body>
     <!-- Header -->
     <header class="header">
         <nav class="nav">
             <div class="nav-container">
                 <div class="logo">
-                    <img src="logo.png" alt="Infin8ty Logo" class="logo-img">
-                    <span class="logo-text">Infin8ty</span>
+                    <a href="index.html" class="logo-link">
+                        <img src="logo.png" alt="Infin8ty Logo" class="logo-img">
+                        <span class="logo-text">Infin8ty</span>
+                    </a>
                 </div>
                 <ul class="nav-menu">
                     <li><a href="index.html" class="nav-link">Home</a></li>
-                    <li><a href="index.html#features" class="nav-link">Features</a></li>
-                    <li><a href="index.html#pricing" class="nav-link">Pricing</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="debit-card.html" class="nav-link">Debit Card</a></li>
+                    <li><a href="offshore-banking.html" class="nav-link">Offshore Banking</a></li>
+                    <li><a href="transact.html" class="nav-link">Transact</a></li>
+                    <li><a href="wallet.html" class="nav-link">Wallet</a></li>
                     <li><a href="contact-us.html" class="nav-link">Contact</a></li>
                     <li><a href="legal.html" class="nav-link">Legal</a></li>
                 </ul>
+                <div class="nav-actions">
+                    <a href="log-in.html" class="btn btn-secondary">Log In</a>
+                    <a href="sign-up.html" class="btn btn-primary active">Sign Up</a>
+                </div>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
             </div>
         </nav>
     </header>
 
-    <!-- Sign Up Section -->
-    <section class="auth-section">
-        <div class="auth-container">
-            <div class="auth-card">
-                <div class="auth-header">
-                    <h1>Create Account</h1>
-                    <p>Join Infin8ty and start your financial journey</p>
+    <!-- Main Content -->
+    <main class="signup-main">
+        <div class="signup-container">
+            <div class="signup-content">
+                <div class="signup-form-section">
+                    <div class="signup-header">
+                        <h1>Create Your Account</h1>
+                        <p>Join Infin8ty and start using our secure banking services</p>
+                    </div>
+                    
+                    <form class="signup-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" required placeholder="Enter your first name">
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" required placeholder="Enter your last name">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" required placeholder="Create a strong password">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="Confirm your password">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="country">Country</label>
+                            <select id="country" name="country" required>
+                                <option value="">Select your country</option>
+                                <option value="US">United States</option>
+                                <option value="CA">Canada</option>
+                                <option value="GB">United Kingdom</option>
+                                <option value="DE">Germany</option>
+                                <option value="FR">France</option>
+                                <option value="AU">Australia</option>
+                                <option value="JP">Japan</option>
+                                <option value="SG">Singapore</option>
+                                <option value="CH">Switzerland</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="terms" value="yes" required>
+                                <span class="checkmark"></span>
+                                I agree to the <a href="legal.html" class="terms-link">Terms & Conditions</a> and <a href="legal.html" class="terms-link">Privacy Policy</a>
+                            </label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="newsletter" value="yes">
+                                <span class="checkmark"></span>
+                                I would like to receive updates about Infin8ty services
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary signup-btn">Create Account</button>
+                    </form>
+                    
+                    <div class="signup-footer">
+                        <p>Already have an account? <a href="log-in.html" class="login-link">Log in here</a></p>
+                    </div>
                 </div>
                 
-                <form class="auth-form">
-                    <div class="form-group">
-                        <label for="firstName">First Name</label>
-                        <input type="text" id="firstName" placeholder="Enter your first name" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="lastName">Last Name</label>
-                        <input type="text" id="lastName" placeholder="Enter your last name" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="email">Email Address</label>
-                        <input type="email" id="email" placeholder="Enter your email" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="phone">Phone Number</label>
-                        <input type="tel" id="phone" placeholder="Enter your phone number" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="password">Password</label>
-                        <input type="password" id="password" placeholder="Create a password" required>
-                        <div class="password-requirements">
-                            <small>Password must be at least 8 characters with uppercase, lowercase, and numbers</small>
+                <div class="signup-benefits">
+                    <h2>Why Choose Infin8ty?</h2>
+                    <div class="benefits-list">
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <img src="logo.png" alt="Infin8ty" class="benefit-img">
+                            </div>
+                            <div class="benefit-text">
+                                <h4>Secure Banking</h4>
+                                <p>Bank-level security with advanced encryption</p>
+                            </div>
                         </div>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="confirmPassword">Confirm Password</label>
-                        <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="country">Country</label>
-                        <select id="country" required>
-                            <option value="">Select your country</option>
-                            <option value="US">United States</option>
-                            <option value="UK">United Kingdom</option>
-                            <option value="CA">Canada</option>
-                            <option value="AU">Australia</option>
-                            <option value="DE">Germany</option>
-                            <option value="FR">France</option>
-                            <option value="other">Other</option>
-                        </select>
-                    </div>
-                    
-                    <div class="form-group checkbox-group">
-                        <input type="checkbox" id="terms" required>
-                        <label for="terms">I agree to the <a href="legal.html" target="_blank">Terms of Service</a> and <a href="legal.html" target="_blank">Privacy Policy</a></label>
-                    </div>
-                    
-                    <div class="form-group checkbox-group">
-                        <input type="checkbox" id="newsletter">
-                        <label for="newsletter">I want to receive updates and promotional emails</label>
-                    </div>
-                    
-                    <button type="submit" class="btn btn-primary btn-full">Create Account</button>
-                </form>
-                
-                <div class="auth-footer">
-                    <p>Already have an account? <a href="log-in.html">Log in here</a></p>
-                </div>
-            </div>
-            
-            <div class="auth-info">
-                <h2>Why Choose Infin8ty?</h2>
-                <div class="benefits-list">
-                    <div class="benefit-item">
-                        <div class="benefit-icon">🔒</div>
-                        <div class="benefit-text">
-                            <h3>Secure & Reliable</h3>
-                            <p>Bank-level security with advanced encryption and fraud protection</p>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <img src="logo.png" alt="Infin8ty" class="benefit-img">
+                            </div>
+                            <div class="benefit-text">
+                                <h4>Global Access</h4>
+                                <p>Access your funds from anywhere in the world</p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="benefit-item">
-                        <div class="benefit-icon">⚡</div>
-                        <div class="benefit-text">
-                            <h3>Fast & Easy</h3>
-                            <p>Quick account setup and instant access to your financial tools</p>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <img src="logo.png" alt="Infin8ty" class="benefit-img">
+                            </div>
+                            <div class="benefit-text">
+                                <h4>Low Fees</h4>
+                                <p>Competitive rates starting from 0.25%</p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="benefit-item">
-                        <div class="benefit-icon">🌍</div>
-                        <div class="benefit-text">
-                            <h3>Global Access</h3>
-                            <p>Manage your finances from anywhere in the world</p>
-                        </div>
-                    </div>
-                    <div class="benefit-item">
-                        <div class="benefit-icon">📱</div>
-                        <div class="benefit-text">
-                            <h3>Mobile First</h3>
-                            <p>Access your account on any device with our mobile app</p>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <img src="logo.png" alt="Infin8ty" class="benefit-img">
+                            </div>
+                            <div class="benefit-text">
+                                <h4>24/7 Support</h4>
+                                <p>Round-the-clock customer support</p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <div class="footer-section">
-                    <div class="footer-logo">
-                        <img src="logo.png" alt="Infin8ty Logo" class="footer-logo-img">
-                        <span>Infin8ty</span>
+                <div class="footer-logo">
+                    <img src="logo.png" alt="Infin8ty Logo" class="footer-logo-img">
+                    <p>Copyright © 2024 | Infin8ty.io | All Rights Reserved</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="wallet.html">Infin8ty Platinum Wallet</a></li>
+                            <li><a href="debit-card.html">Infin8ty Platinum Visa Debit Card</a></li>
+                            <li><a href="offshore-banking.html">Offshore Bank Account</a></li>
+                        </ul>
                     </div>
-                    <p>Revolutionizing payment solutions for the digital age.</p>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="index.html">About Us</a></li>
+                            <li><a href="contact-us.html">Referral Program</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="legal.html">Terms & Conditions</a></li>
+                            <li><a href="legal.html">Privacy Policy</a></li>
+                            <li><a href="legal.html">Account Terms</a></li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="footer-section">
-                    <h4>Product</h4>
-                    <ul>
-                        <li><a href="index.html#features">Features</a></li>
-                        <li><a href="index.html#pricing">Pricing</a></li>
-                        <li><a href="debit-card.html">Debit Card</a></li>
-                        <li><a href="offshore-banking.html">Banking</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Company</h4>
-                    <ul>
-                        <li><a href="legal.html">Terms of Service</a></li>
-                        <li><a href="legal.html">Privacy Policy</a></li>
-                        <li><a href="legal.html">Cookie Policy</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Support</h4>
-                    <ul>
-                        <li><a href="contact-us.html">Contact Us</a></li>
-                        <li><a href="legal.html">Legal</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 Infin8ty. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
-    <script src="config.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
