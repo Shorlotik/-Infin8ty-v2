@@ -1,0 +1,10 @@
+services:
+  infin8ty-v2:
+    image: ${CI_REGISTRY_IMAGE}:${DOCKER_IMAGE_TAG}
+    container_name: infin8ty-v2-website
+    ports:
+      - "10002:80"
+    environment:
+      - DOMAIN=infin8ty-v2.dev.progmateq.com
+      - SITE_URL=https://infin8ty-v2.dev.progmateq.com
+    restart: unless-stopped
