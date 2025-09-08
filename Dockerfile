@@ -5,12 +5,7 @@ FROM nginx:alpine
 WORKDIR /usr/share/nginx/html
 
 # Copy website files
-COPY index.html .
-COPY legal.html .
-COPY styles.css .
-COPY script.js .
-COPY config.js .
-COPY logo.png .
+COPY . . 
 
 # Create nginx configuration for infin8ty-v2.dev.progmateq.com
 RUN echo 'server { \
