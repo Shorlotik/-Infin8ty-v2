@@ -1,39 +1,21 @@
 # Infin8ty v2 Docker Image
 FROM nginx:alpine
 
+# Install curl for health check
+RUN apk add --no-cache curl
+
 # Set working directory
 WORKDIR /usr/share/nginx/html
 
-# Copy website files
+# Copy only necessary website files
 COPY index.html .
-COPY legal.html .
+COPY *.html .
 COPY styles.css .
 COPY script.js .
-COPY config.js .
 COPY logo.png .
 
-# Create nginx configuration for infin8ty-v2.dev.progmateq.com
-RUN echo 'server { \
-    listen 80; \
-    server_name infin8ty-v2.dev.progmateq.com; \
-    root /usr/share/nginx/html; \
-    index index.html; \
-    \
-    location / { \
-        try_files $uri $uri/ /index.html; \
-    } \
-    \
-    location ~* \.(js|css|png|jpg|jpeg|gif|ico|svg)$ { \
-        expires 1y; \
-        add_header Cache-Control "public, immutable"; \
-    } \
-    \
-    location /health { \
-        access_log off; \
-        return 200 "healthy\n"; \
-        add_header Content-Type text/plain; \
-    } \
-}' > /etc/nginx/conf.d/default.conf
+# Copy nginx configuration
+COPY nginx/nginx.conf /etc/nginx/conf.d/default.conf
 
 # Expose port 80
 EXPOSE 80
