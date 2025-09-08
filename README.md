@@ -2,11 +2,11 @@
 
 Современный сайт для бренда Infin8ty с доменом `infin8ty-v2.dev.progmateq.com`
 
-## 🚀 Быстрый старт
+## Быстрый старт
 
 ### Локальный запуск
 ```bash
-# Открыть index.html в браузере
+# Открыть index.html в браузере:
 open index.html
 ```
 
