@@ -12,9 +12,6 @@ COPY script.js .
 COPY config.js .
 COPY logo.png .
 
-# Copy nginx configuration
-COPY nginx.conf /etc/nginx/conf.d/default.conf
-
 # Create nginx configuration for infin8ty-v2.dev.progmateq.com
 RUN echo 'server { \
     listen 80; \
