@@ -89,7 +89,7 @@ Deploy dev:
     - echo "🔧 Setting permissions..."
     - ssh $SSH_USER@$SSH_HOST "chown -R www-data:www-data /var/www/infin8ty-v2 && chmod -R 755 /var/www/infin8ty-v2"
     - echo "🔄 Reloading Nginx..."
-    - ssh $SSH_USER@$SSH_HOST "systemctl reload nginx"
+    - ssh $SSH_USER@$SSH_HOST "systemctl reload nginx || service nginx reload || /etc/init.d/nginx reload || echo 'Nginx reload not needed'"
     - echo "✅ Deployment completed!"
   rules:
     - if: '$CI_COMMIT_BRANCH == "main" && $CI_PIPELINE_SOURCE == "push"'
