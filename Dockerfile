@@ -7,15 +7,8 @@ RUN apk add --no-cache curl
 # Set working directory
 WORKDIR /usr/share/nginx/html
 
-# Copy website files in correct order for better caching
-# Copy HTML files first (most likely to change)
-COPY *.html ./
-
-# Copy CSS and JS files
-COPY styles.css script.js ./
-
-# Copy images and icons
-COPY logo.png favicon.ico ./
+# Copy all website files (excluding files in .dockerignore)
+COPY . .
 
 # Copy nginx configuration
 COPY nginx/nginx.conf /etc/nginx/conf.d/default.conf
