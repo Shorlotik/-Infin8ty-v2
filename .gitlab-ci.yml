@@ -76,21 +76,12 @@ Deploy dev:
     name: dev
   <<: *deploy-template
   script:
-    - echo "🚀 Deploying Infin8ty website..."
-    - echo "📁 Creating backup..."
-    - ssh $SSH_USER@$SSH_HOST "mkdir -p /var/www/infin8ty-v2.backup.$(date +%Y%m%d_%H%M%S)"
-    - ssh $SSH_USER@$SSH_HOST "cp -r /var/www/infin8ty-v2/* /var/www/infin8ty-v2.backup.$(date +%Y%m%d_%H%M%S)/ 2>/dev/null || true"
-    - echo "📄 Copying HTML files..."
-    - scp *.html $SSH_USER@$SSH_HOST:/var/www/infin8ty-v2/
-    - echo "🎨 Copying CSS and JS files..."
-    - scp styles.css script.js $SSH_USER@$SSH_HOST:/var/www/infin8ty-v2/
-    - echo "🖼️ Copying images..."
-    - scp logo.png favicon.ico $SSH_USER@$SSH_HOST:/var/www/infin8ty-v2/
-    - echo "🔧 Setting permissions..."
-    - ssh $SSH_USER@$SSH_HOST "chown -R www-data:www-data /var/www/infin8ty-v2 && chmod -R 755 /var/www/infin8ty-v2"
-    - echo "🔄 Reloading Nginx..."
-    - ssh $SSH_USER@$SSH_HOST "systemctl reload nginx || service nginx reload || /etc/init.d/nginx reload || echo 'Nginx reload not needed'"
-    - echo "✅ Deployment completed!"
+    - docker context create remote --description "remote docker host" --docker "host=ssh://$SSH_USER@$SSH_HOST"
+    - docker context use remote
+    - docker context ls
+    - docker-compose --context remote -f deploy-docker-compose.yml pull -q
+    - docker-compose --context remote -f deploy-docker-compose.yml up -d
+    - docker --context remote ps
   rules:
     - if: '$CI_COMMIT_BRANCH == "main" && $CI_PIPELINE_SOURCE == "push"'
       when: always
