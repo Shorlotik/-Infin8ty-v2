@@ -12,7 +12,7 @@ WORKDIR /usr/share/nginx/html
 COPY *.html ./
 
 # Copy CSS and JS files
-COPY styles.css script.js config.js ./
+COPY styles.css script.js ./
 
 # Copy images and icons
 COPY logo.png favicon.ico ./
