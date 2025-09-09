@@ -7,15 +7,22 @@ RUN apk add --no-cache curl
 # Set working directory
 WORKDIR /usr/share/nginx/html
 
-# Copy only necessary website files
-COPY index.html .
-COPY *.html .
-COPY styles.css .
-COPY script.js .
-COPY logo.png .
+# Copy website files in correct order for better caching
+# Copy HTML files first (most likely to change)
+COPY *.html ./
+
+# Copy CSS and JS files
+COPY styles.css script.js config.js ./
+
+# Copy images and icons
+COPY logo.png favicon.ico ./
 
 # Copy nginx configuration
 COPY nginx/nginx.conf /etc/nginx/conf.d/default.conf
+
+# Set proper permissions
+RUN chown -R nginx:nginx /usr/share/nginx/html && \
+    chmod -R 755 /usr/share/nginx/html
 
 # Expose port 80
 EXPOSE 80
