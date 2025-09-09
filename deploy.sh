@@ -44,7 +44,7 @@ fi
 
 # Copy new files
 echo -e "${YELLOW}📋 Copying new files...${NC}"
-cp *.html *.css *.js *.png "$SITE_DIR/" 2>/dev/null || {
+cp *.html *.css *.js *.png *.ico "$SITE_DIR/" 2>/dev/null || {
     echo -e "${RED}❌ Failed to copy files. Make sure you're in the project directory.${NC}"
     exit 1
 }
