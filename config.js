@@ -16,11 +16,9 @@ window.SITE_CONFIG = {
         address: '123 Innovation Drive, Tech City, TC 12345'
     },
     
-    // Social Media
+    // Social Media (removed external links)
     social: {
-        twitter: 'https://twitter.com/infin8ty',
-        linkedin: 'https://linkedin.com/company/infin8ty',
-        github: 'https://github.com/infin8ty'
+        // No external social media links
     },
     
     // SEO Meta Tags
