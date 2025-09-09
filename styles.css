@@ -893,31 +893,7 @@ p {
     max-height: 80px;
 }
 
-/* Social Icons Styles */
-.elementor-social-icons-wrapper {
-    display: flex;
-    gap: 1rem;
-    margin-top: 1rem;
-}
-
-.elementor-social-icon {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--bg-secondary);
-    color: var(--text-secondary);
-    text-decoration: none;
-    transition: all 0.3s ease;
-}
-
-.elementor-social-icon:hover {
-    background: var(--primary-color);
-    color: white;
-    transform: translateY(-2px);
-}
+/* Social Icons Styles - Removed */
 
 /* Icon List Styles */
 .elementor-icon-list-items {
@@ -1407,29 +1383,7 @@ p {
     color: #6366f1;
 }
 
-.social-links {
-    display: flex;
-    gap: 1rem;
-    align-items: center;
-}
-
-.social-link {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 40px;
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 50%;
-    color: white;
-    text-decoration: none;
-    transition: all 0.3s ease;
-}
-
-.social-link:hover {
-    background: var(--gradient-infin8ty);
-    transform: translateY(-2px);
-}
+/* Social links styles - Removed */
 
 .footer-right {
     display: grid;
@@ -1501,9 +1455,7 @@ p {
         gap: 1rem;
     }
     
-    .social-links {
-        justify-content: center;
-    }
+    /* Social links media query - Removed */
 }
 
 .footer-bottom {
@@ -2705,9 +2657,7 @@ textarea:focus {
         align-items: center;
     }
     
-    .elementor-social-icons-wrapper {
-        justify-content: center;
-    }
+    /* Elementor social icons media query - Removed */
     
     .raven-testimonial {
         padding: 1.5rem;
