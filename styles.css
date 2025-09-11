@@ -591,11 +591,13 @@ p {
 
 /* Hero Section Styles */
 .hero-section {
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%); /* Infin8ty gradient */
+    background: url('fon.jpg') center center/cover no-repeat,
+                linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%); /* Fallback gradient */
     padding: 120px 0;
     color: white; /* White text on gradient */
     position: relative;
     overflow: hidden;
+    min-height: 100vh;
 }
 
 /* Special styles for main page hero title */
@@ -617,8 +619,8 @@ p {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(45deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 50%, rgba(255,255,255,0.05) 100%);
-    opacity: 0.3;
+    background: linear-gradient(45deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.4) 100%);
+    opacity: 0.8;
     pointer-events: none;
 }
 
@@ -711,6 +713,7 @@ p {
     color: white;
     margin-bottom: 1rem;
     font-size: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
 }
 
 .offshore-benefits .benefits-list {
@@ -720,11 +723,12 @@ p {
 }
 
 .offshore-benefits .benefits-list li {
-    color: #374151;
+    color: #ffffff;
     padding: 0.5rem 0;
     font-size: 1.1rem;
     position: relative;
     padding-left: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
 }
 
 .offshore-benefits .benefits-list li::before {
@@ -741,7 +745,8 @@ p {
 
 /* Debit Card Section */
 .debit-card-section {
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%); /* Infin8ty gradient */
+    background: url('fon.jpg') center center/cover no-repeat,
+                linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%); /* Fallback gradient */
     padding: 80px 0;
     color: white;
     position: relative;
@@ -755,8 +760,8 @@ p {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(45deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 50%, rgba(255,255,255,0.05) 100%);
-    opacity: 0.3;
+    background: linear-gradient(45deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.4) 100%);
+    opacity: 0.8;
     pointer-events: none;
 }
 
@@ -772,10 +777,22 @@ p {
     margin-bottom: 1rem;
 }
 
+.debit-content h2 {
+    color: #ffffff !important;
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.9), 2px 2px 4px rgba(0, 0, 0, 0.7), 1px 1px 2px rgba(0, 0, 0, 0.5) !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.02em;
+    background: none !important;
+    -webkit-background-clip: unset !important;
+    -webkit-text-fill-color: #ffffff !important;
+    background-clip: unset !important;
+}
+
 .debit-content .section-subtitle {
-    color: #374151;
+    color: #ffffff;
     font-size: 1.2rem;
     margin-bottom: 2rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
 }
 
 .debit-features {
@@ -784,11 +801,12 @@ p {
 }
 
 .debit-features li {
-    color: #374151;
+    color: #ffffff;
     padding: 0.5rem 0;
     font-size: 1.1rem;
     position: relative;
     padding-left: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
 }
 
 .debit-features li::before {
@@ -802,7 +820,8 @@ p {
 
 /* Advantage Section */
 .advantage-section {
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%); /* Infin8ty gradient */
+    background: url('fon.jpg') center center/cover no-repeat,
+                linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%); /* Fallback gradient */
     padding: 80px 0;
     color: white;
     position: relative;
@@ -816,8 +835,8 @@ p {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(45deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 50%, rgba(255,255,255,0.05) 100%);
-    opacity: 0.3;
+    background: linear-gradient(45deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.4) 100%);
+    opacity: 0.8;
     pointer-events: none;
 }
 
@@ -839,11 +858,12 @@ p {
 }
 
 .advantage-features li {
-    color: #374151;
+    color: #ffffff;
     padding: 0.5rem 0;
     font-size: 1.1rem;
     position: relative;
     padding-left: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
 }
 
 .advantage-features li::before {
@@ -3125,6 +3145,18 @@ textarea:focus {
     align-items: center;
 }
 
+.debit-card-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.debit-card-image:hover {
+    transform: scale(1.05);
+}
+
 .debit-card {
     background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
     border-radius: 20px;
@@ -3208,10 +3240,28 @@ textarea:focus {
     height: auto;
     max-height: 400px;
     object-fit: contain;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.advantage-img:hover {
+    transform: scale(1.05);
 }
 
 .advantage-text {
     max-width: 600px;
+}
+
+.advantage-text h2 {
+    color: #ffffff !important;
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.9), 2px 2px 4px rgba(0, 0, 0, 0.7), 1px 1px 2px rgba(0, 0, 0, 0.5) !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.02em;
+    background: none !important;
+    -webkit-background-clip: unset !important;
+    -webkit-text-fill-color: #ffffff !important;
+    background-clip: unset !important;
 }
 
 /* Features Section */
@@ -3330,7 +3380,8 @@ textarea:focus {
 }
 
 .debit-hero {
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%);
+    background: url('fon.jpg') center center/cover no-repeat,
+                linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%);
     padding: 120px 0;
     color: white;
     position: relative;
@@ -3344,8 +3395,8 @@ textarea:focus {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(45deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 50%, rgba(255,255,255,0.05) 100%);
-    opacity: 0.3;
+    background: linear-gradient(45deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.4) 100%);
+    opacity: 0.8;
     pointer-events: none;
 }
 
@@ -3588,7 +3639,8 @@ textarea:focus {
 }
 
 .offshore-hero {
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%);
+    background: url('fon.jpg') center center/cover no-repeat,
+                linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%);
     padding: 120px 0;
     color: white;
     position: relative;
@@ -3602,8 +3654,8 @@ textarea:focus {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(45deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 50%, rgba(255,255,255,0.05) 100%);
-    opacity: 0.3;
+    background: linear-gradient(45deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.4) 100%);
+    opacity: 0.8;
     pointer-events: none;
 }
 
@@ -3808,7 +3860,8 @@ textarea:focus {
 }
 
 .pricing-hero {
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%);
+    background: url('fon.jpg') center center/cover no-repeat,
+                linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%);
     padding: 120px 0;
     color: white;
     text-align: center;
@@ -3823,8 +3876,8 @@ textarea:focus {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(45deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 50%, rgba(255,255,255,0.05) 100%);
-    opacity: 0.3;
+    background: linear-gradient(45deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.4) 100%);
+    opacity: 0.8;
     pointer-events: none;
 }
 
@@ -3851,9 +3904,10 @@ textarea:focus {
 
 .pricing-hero p {
     font-size: 1.25rem;
-    color: #374151;
+    color: #ffffff;
     max-width: 600px;
     margin: 0 auto;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
 }
 
 /* Pricing Plans */
@@ -4123,7 +4177,8 @@ textarea:focus {
 }
 
 .transact-hero {
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%);
+    background: url('fon.jpg') center center/cover no-repeat,
+                linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%);
     padding: 120px 0;
     color: white;
     position: relative;
@@ -4137,8 +4192,8 @@ textarea:focus {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(45deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 50%, rgba(255,255,255,0.05) 100%);
-    opacity: 0.3;
+    background: linear-gradient(45deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.4) 100%);
+    opacity: 0.8;
     pointer-events: none;
 }
 
@@ -4319,7 +4374,8 @@ textarea:focus {
 }
 
 .wallet-hero {
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%);
+    background: url('fon.jpg') center center/cover no-repeat,
+                linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%);
     padding: 120px 0;
     color: white;
     position: relative;
@@ -4333,8 +4389,8 @@ textarea:focus {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(45deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 50%, rgba(255,255,255,0.05) 100%);
-    opacity: 0.3;
+    background: linear-gradient(45deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.4) 100%);
+    opacity: 0.8;
     pointer-events: none;
 }
 
@@ -4946,7 +5002,8 @@ textarea:focus {
 }
 
 .contact-hero {
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%);
+    background: url('fon.jpg') center center/cover no-repeat,
+                linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%);
     padding: 120px 0;
     color: white;
     text-align: center;
@@ -4961,8 +5018,8 @@ textarea:focus {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(45deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 50%, rgba(255,255,255,0.05) 100%);
-    opacity: 0.3;
+    background: linear-gradient(45deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.4) 100%);
+    opacity: 0.8;
     pointer-events: none;
 }
 
@@ -5499,7 +5556,8 @@ textarea:focus {
 }
 
 .legal-hero {
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%);
+    background: url('fon.jpg') center center/cover no-repeat,
+                linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f59e0b 100%);
     padding: 120px 0;
     color: white;
     text-align: center;
@@ -5514,8 +5572,8 @@ textarea:focus {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(45deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 50%, rgba(255,255,255,0.05) 100%);
-    opacity: 0.3;
+    background: linear-gradient(45deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.4) 100%);
+    opacity: 0.8;
     pointer-events: none;
 }
 
