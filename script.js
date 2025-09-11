@@ -10,22 +10,68 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
     
-    // Raven mobile navigation toggle
-    const ravenNavToggle = document.querySelector('.raven-nav-menu-toggle');
-    const ravenNavMobile = document.querySelector('.raven-nav-menu-mobile');
-    const ravenNavClose = document.querySelector('.raven-nav-menu-close-button');
+    // Mobile navigation toggle
+    const mobileMenuToggle = document.querySelector('.mobile-menu-toggle-button');
+    const mobileMenuOverlay = document.querySelector('.mobile-menu-overlay');
+    const mobileMenuClose = document.querySelector('.mobile-menu-close');
+    const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
     
-    if (ravenNavToggle && ravenNavMobile) {
-        ravenNavToggle.addEventListener('click', function() {
-            ravenNavMobile.classList.add('active');
+    // Open mobile menu
+    if (mobileMenuToggle && mobileMenuOverlay) {
+        mobileMenuToggle.addEventListener('click', function() {
+            mobileMenuOverlay.classList.add('active');
+            mobileMenuToggle.classList.add('active');
+            document.body.style.overflow = 'hidden'; // Prevent background scrolling
         });
     }
     
-    if (ravenNavClose && ravenNavMobile) {
-        ravenNavClose.addEventListener('click', function() {
-            ravenNavMobile.classList.remove('active');
+    // Close mobile menu
+    if (mobileMenuClose && mobileMenuOverlay) {
+        mobileMenuClose.addEventListener('click', function() {
+            closeMobileMenu();
         });
     }
+    
+    // Close mobile menu when clicking on overlay
+    if (mobileMenuOverlay) {
+        mobileMenuOverlay.addEventListener('click', function(e) {
+            if (e.target === mobileMenuOverlay) {
+                closeMobileMenu();
+            }
+        });
+    }
+    
+    // Close mobile menu when clicking on nav links
+    mobileNavLinks.forEach(link => {
+        link.addEventListener('click', function() {
+            closeMobileMenu();
+        });
+    });
+    
+    // Close mobile menu function
+    function closeMobileMenu() {
+        if (mobileMenuOverlay) {
+            mobileMenuOverlay.classList.remove('active');
+        }
+        if (mobileMenuToggle) {
+            mobileMenuToggle.classList.remove('active');
+        }
+        document.body.style.overflow = ''; // Restore scrolling
+    }
+    
+    // Close mobile menu on escape key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && mobileMenuOverlay && mobileMenuOverlay.classList.contains('active')) {
+            closeMobileMenu();
+        }
+    });
+    
+    // Handle window resize
+    window.addEventListener('resize', function() {
+        if (window.innerWidth > 768 && mobileMenuOverlay && mobileMenuOverlay.classList.contains('active')) {
+            closeMobileMenu();
+        }
+    });
     
     // Close mobile menu when clicking on a link
     const navLinks = document.querySelectorAll('.nav-link');
